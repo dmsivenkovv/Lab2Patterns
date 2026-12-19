@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/01_Composite/">
+    <Project Path="01_Composite/Composite.csproj" />
+  </Folder>
+  <Folder Name="/02_Adapter/">
+    <Project Path="02_Adapter/Adapter.csproj" />
+  </Folder>
+  <Folder Name="/03_Bridge/">
+    <Project Path="03_Bridge/Bridge.csproj" />
+  </Folder>
+  <Folder Name="/04_Facade/">
+    <Project Path="04_Facade/Facade.csproj" />
+  </Folder>
+  <Folder Name="/05_Decorator/">
+    <Project Path="05_Decorator/Decorator.csproj" />
+  </Folder>
+  <Folder Name="/06_Flyweight/">
+    <Project Path="06_Flyweight/Flyweight.csproj" />
+  </Folder>
+  <Folder Name="/07_Proxy/">
+    <Project Path="07_Proxy/Proxy.csproj" />
+  </Folder>
+</Solution>
